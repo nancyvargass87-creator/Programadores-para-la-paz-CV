@@ -1,0 +1,5 @@
+pregunta4 
+respuesta
+La relación entre esas tres cosas es más cercana de lo que parece. Todo gira alrededor de responsabilidad, organización y confianza en entornos digitales.
+Cuando hablamos del uso responsable de la información en internet, nos referimos a verificar lo que compartimos, no difundir cosas falsas y respetar a los demás. Eso conecta directamente con la participación ciudadana, porque hoy en día muchas opiniones, debates y decisiones pasan por redes y plataformas digitales. Si la gente comparte información falsa o manipulada, la participación deja de ser útil y puede generar problemas como desinformación o conflictos.
+Ahora, si lo miramos desde el lado técnico con herramientas como Git, pasa algo parecido pero en el trabajo colaborativo. Git sirve para organizar cambios, trabajar en equipo y mantener un control claro de lo que cada persona hace. Para que funcione bien, cada integrante debe ser responsable: escribir cambios claros, no dañar el trabajo de otros y seguir buenas prácticas. Si alguien actúa sin cuidado, puede afectar todo el proyecto.
