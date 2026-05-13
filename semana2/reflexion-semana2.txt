@@ -1,0 +1,5 @@
+saber utilizarla terminal para navegar y organizar 
+archivos es una habilidad fundamental paraun 
+desarrollador porque proporciona velocidad 
+automatizacion y control total sobre el entorno de 
+desarrollo superando las limitaciones
