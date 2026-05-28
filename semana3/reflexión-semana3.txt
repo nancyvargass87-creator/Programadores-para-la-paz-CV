@@ -1,0 +1,9 @@
+Pienso que es muy importante que los proyectos de software usen herramientas como Git porque ayudan a mantener un orden en todos los cambios que se hacen.
+Antes pensaba que solo servía para guardar archivos, pero ahora entiendo que también permite trabajar en equipo sin perder información.
+Con Git se puede ver quién hizo cada cambio y en qué momento se realizó.
+Eso ayuda mucho cuando aparece un error, porque se puede volver a una versión anterior del proyecto.
+También evita confusiones cuando varias personas trabajan en el mismo código al mismo tiempo.
+Otra ventaja es que permite experimentar nuevas ideas sin dañar el proyecto principal.
+Como alguien que está aprendiendo desarrollo, siento que Git hace el trabajo más organizado y profesional.
+Además, es una herramienta muy usada en empresas y proyectos reales.
+Por eso considero que aprender a usar Git es algo necesario para cualquier persona que quiera trabajar en software  
