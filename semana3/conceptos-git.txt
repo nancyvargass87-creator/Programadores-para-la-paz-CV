@@ -1,0 +1,4 @@
+El repositorio  es donde se aguarda y se organiza la  información y archivos para modificar  y compartir  fácilmente
+El commit es una fotografia
+el push es para subir la actividad
+
